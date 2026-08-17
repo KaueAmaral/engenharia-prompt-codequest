@@ -114,6 +114,10 @@ A estratégia foi utilizada como linha de base para comparação com a abordagem
 Nesse cenário, o modelo precisa interpretar o objetivo da aplicação utilizando apenas a instrução fornecida, sem receber exemplos conceituais de outras plataformas.
 
 ### Evidência
+<img width="1600" height="900" alt="WhatsApp Image 2026-08-16 at 7 25 24 PM (1)" src="https://github.com/user-attachments/assets/6d87a32f-b9bd-477e-add5-f1bd274ce93a" />
+<img width="1600" height="900" alt="WhatsApp Image 2026-08-16 at 7 26 20 PM" src="https://github.com/user-attachments/assets/63468fc1-4bca-4ec0-9949-1bb07d07f83f" />
+<img width="1600" height="900" alt="WhatsApp Image 2026-08-16 at 7 33 01 PM" src="https://github.com/user-attachments/assets/9cb8f528-1fc7-42c0-9a31-947d4827dd7d" />
+
 
 ---
 
@@ -354,6 +358,11 @@ Aplicação completa e funcional em React + TypeScript + Tailwind CSS.
 ```
 
 ### Evidência
+<img width="1600" height="900" alt="WhatsApp Image 2026-08-16 at 7 36 13 PM (1)" src="https://github.com/user-attachments/assets/1bf5a8ee-44d3-41f2-94ef-7b3de0f2d0ed" />
+<img width="1600" height="900" alt="WhatsApp Image 2026-08-16 at 8 04 19 PM (1)" src="https://github.com/user-attachments/assets/4dcbcb9e-2b82-4349-ab58-f74e3a19b9e3" />
+<img width="1600" height="900" alt="WhatsApp Image 2026-08-16 at 8 10 13 PM" src="https://github.com/user-attachments/assets/f45cac21-0149-4c3c-9447-4b1a68337c54" />
+
+
 
 ---
 
@@ -361,7 +370,7 @@ Aplicação completa e funcional em React + TypeScript + Tailwind CSS.
 
 Além da comparação entre Zero-shot e Few-shot, foi realizado um experimento específico para avaliar o efeito da **curadoria de contexto**.
 
-O professor solicitou a realização da mesma tarefa utilizando duas quantidades diferentes de contexto: uma contendo informações amplas do projeto e outra contendo somente as informações relevantes.
+Para isso foi utilizado duas quantidades diferentes de contexto: uma contendo informações amplas do projeto e outra contendo somente as informações relevantes.
 
 A tarefa utilizada nas duas chamadas foi:
 
@@ -407,7 +416,7 @@ Tamanho do arquivo na execução oficial:
 | Thinking |  1.295 |
 | Total    | 11.354 |
 
-### Evidência
+
 
 ---
 
@@ -428,7 +437,7 @@ Tamanho do arquivo na execução oficial:
 | Thinking |  1.738 |
 | Total    |  8.769 |
 
-### Evidência
+
 
 ---
 
@@ -450,6 +459,8 @@ Entretanto, não é correto atribuir toda a redução do consumo total exclusiva
 A conclusão segura é que a curadoria de contexto reduziu significativamente a quantidade de tokens de entrada e, nessa execução, também foi acompanhada por uma redução do consumo total de tokens.
 
 ### Evidência
+<img width="1600" height="900" alt="WhatsApp Image 2026-08-16 at 9 33 12 PM (1)" src="https://github.com/user-attachments/assets/c4eaa303-e16f-471d-b3dd-b99a7d0b69db" />
+
 
 ---
 
@@ -484,6 +495,7 @@ A execução Few-shot apresentou um consumo significativamente maior de tokens.
 Isso está relacionado à maior quantidade de informações, referências e restrições presentes no prompt Few-shot em comparação com a instrução utilizada no Zero-shot.
 
 ### Evidências
+<img width="1600" height="900" alt="WhatsApp Image 2026-08-16 at 9 19 35 PM" src="https://github.com/user-attachments/assets/c1cf7b6e-2464-4af1-8e60-e02363cfc55b" />
 
 ---
 
@@ -530,33 +542,24 @@ O valor utilizado para output considera os tokens de saída cobrados conforme a 
 
 # 6. Evidências
 
-As evidências do trabalho são armazenadas no diretório `evidencias/`.
+As evidências dos experimentos serão apresentadas por meio de capturas de tela
+dos prompts, das execuções e dos resultados retornados pela API.
 
-A organização utilizada é:
+Entre as principais evidências estão:
 
-```text
-evidencias/
-├── 01-zero-shot-prompt.png
-├── 02-few-shot-prompt.png
-├── 03-zero-shot-usage.png
-├── 04-few-shot-usage.png
-├── 05-contexto-completo.png
-├── 06-contexto-relevante.png
-├── 07-contexto-comparacao.png
-├── 08-deploy-zero-shot.png
-└── 09-deploy-few-shot.png
-```
+- Prompt utilizado no experimento Zero-shot;
+- Prompt Few-shot completo;
+- Resultado da execução Zero-shot;
+- Resultado da execução Few-shot;
+- Execução com contexto completo;
+- Execução com contexto relevante;
+- Comparação dos resultados de consumo de tokens;
+- Publicação do CodeQuest Zero-shot;
+- Publicação do CodeQuest Few-shot.
 
-Também foram utilizados os arquivos de resultados gerados diretamente pelos scripts:
-
-```text
+Os resultados quantitativos também foram registrados nos arquivos:
 resultados.json
 resultados-contexto.json
-```
-
-Esses arquivos armazenam os dados retornados pelo `usageMetadata` das chamadas realizadas.
-
-Os números apresentados neste README foram mantidos de acordo com os resultados registrados nos experimentos.
 
 ---
 
@@ -572,7 +575,6 @@ Repositório:
 
 **https://github.com/KaueAmaral/exemploZeroShot**
 
-### Evidência
 
 ---
 
@@ -586,7 +588,6 @@ Repositório:
 
 **https://github.com/KaueAmaral/exemploFewShot**
 
-### Evidência
 
 ---
 
@@ -594,11 +595,10 @@ Repositório:
 
 | Nome      | RA        |
 | --------- | --------- |
-| PREENCHER | PREENCHER |
-| PREENCHER | PREENCHER |
-| PREENCHER | PREENCHER |
-| PREENCHER | PREENCHER |
-| PREENCHER | PREENCHER |
+| Andrey Eduardo Indras | 23050861-2 |
+| Kaue Emanoel Tosta do Amaral | 23079542-2 |
+| Gabriel de Souza Sena | 23018106-2 |
+
 
 O trabalho foi desenvolvido em grupo, porém a avaliação possui caráter individual. Cada integrante deve estar apto a explicar sua participação no desenvolvimento e os experimentos realizados.
 
