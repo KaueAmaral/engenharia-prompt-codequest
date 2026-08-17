@@ -598,6 +598,8 @@ Repositório:
 | Andrey Eduardo Indras | 23050861-2 |
 | Kaue Emanoel Tosta do Amaral | 23079542-2 |
 | Gabriel de Souza Sena | 23018106-2 |
+| Victor Hugo Rodrigues de Oliveira | 23418156-2 |
+| Augusto Ogawa | 23175970-2 |
 
 
 O trabalho foi desenvolvido em grupo, porém a avaliação possui caráter individual. Cada integrante deve estar apto a explicar sua participação no desenvolvimento e os experimentos realizados.
