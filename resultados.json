@@ -1,0 +1,17 @@
+{
+  "model": "gemini-3.6-flash",
+  "zeroShot": {
+    "inputTokens": 17,
+    "outputTokens": 4074,
+    "thinkingTokens": 1131,
+    "totalTokens": 5222,
+    "serviceTier": "standard"
+  },
+  "fewShot": {
+    "inputTokens": 1356,
+    "outputTokens": 16290,
+    "thinkingTokens": 2018,
+    "totalTokens": 19664,
+    "serviceTier": "standard"
+  }
+}

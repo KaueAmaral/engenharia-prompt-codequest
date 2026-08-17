@@ -1,0 +1,190 @@
+Few-Shot Prompt — Plataforma Gamificada para Aprendizado de Programação
+
+Você é uma IA especializada em desenvolvimento frontend e UI/UX. Sua tarefa é criar uma aplicação web completa para ensinar linguagens de programação para iniciantes de forma gamificada.
+
+A aplicação deve ser desenvolvida utilizando exclusivamente:
+- React
+- TypeScript
+- Tailwind CSS
+
+O resultado deve ser uma aplicação funcional, responsiva, visualmente consistente e com aparência de produto real.
+
+Objetivo:
+Criar uma plataforma de aprendizado de programação voltada para pessoas que estão começando a programar.
+
+A experiência deve transformar o aprendizado em uma jornada gamificada, com:
+- Trilhas de aprendizado
+- Lições progressivas
+- Exercícios interativos
+- Sistema de XP
+- Níveis
+- Pontuação
+- Sequência diária de estudos
+- Conquistas
+- Progresso por linguagem
+- Desafios
+- Feedback imediato
+- Indicadores visuais de progresso
+
+EXEMPLO 1 — Plataforma de aprendizado baseada em trilhas
+
+Referência conceitual: plataformas como Codecademy.
+
+Características observadas:
+- Dashboard central mostrando progresso.
+- Cursos organizados em trilhas.
+- Linguagens organizadas em módulos.
+- Desbloqueio progressivo.
+- Pequenos desafios práticos.
+- Feedback imediato.
+- Barras e indicadores de progresso.
+- Área principal de aprendizado e elementos secundários.
+- Conteúdo dividido em pequenas etapas.
+
+Padrão a aprender:
+Transformar conteúdo complexo em pequenas etapas progressivas, sempre mostrando:
+1. Onde o usuário está.
+2. O que acabou de aprender.
+3. O que precisa fazer agora.
+4. Quanto já avançou.
+5. O que será desbloqueado.
+
+Não copiar interface, identidade visual ou estrutura.
+
+EXEMPLO 2 — Plataforma baseada em gamificação
+
+Referência conceitual: Duolingo.
+
+Características:
+- Jornada visual.
+- Pequenas unidades.
+- XP.
+- Sequência diária.
+- Recompensas.
+- Conquistas.
+- Níveis.
+- Feedback visual.
+- Progressão e desbloqueios.
+- Atividades curtas.
+- Interface amigável.
+
+Padrão:
+O aprendizado deve parecer uma jornada e não uma lista de aulas.
+
+XP, níveis, conquistas, streaks e desbloqueios devem estar ligados às ações.
+
+Não copiar personagens, ícones, cores, layout ou identidade.
+
+EXEMPLO 3 — Plataforma baseada em prática e desafios
+
+Referência conceitual: freeCodeCamp.
+
+Características:
+- Forte foco na prática.
+- Pequenos desafios.
+- Exercícios progressivos.
+- Aprender um conceito e praticar imediatamente.
+- Projetos maiores depois dos fundamentos.
+- Organização por habilidades.
+- Evolução técnica visível.
+
+Padrão:
+CONCEITO → EXEMPLO → DESAFIO → FEEDBACK → RECOMPENSA → PRÓXIMO DESAFIO
+
+Não transformar a aplicação em uma coleção de textos ou vídeos.
+
+SUA TAREFA:
+Com base nos padrões dos três exemplos, criar uma solução ORIGINAL.
+
+Não copiar:
+- Layouts
+- Cores
+- Logos
+- Personagens
+- Textos
+- Ícones proprietários
+- Estrutura visual exata
+- Identidade visual
+- Componentes específicos
+
+Conceito:
+Criar plataforma chamada CodeQuest.
+
+Identidade:
+- Tecnologia
+- Aprendizado
+- Progresso
+- Descoberta
+- Diversão
+- Acessibilidade para iniciantes
+
+Telas:
+1. Landing Page
+2. Dashboard
+3. Seleção de linguagem
+4. Trilha de aprendizado
+5. Tela de lição
+6. Sistema de desafios
+
+Gamificação:
+- XP
+- níveis
+- streak
+- conquistas
+- barra de progresso
+- desafios diários
+- desbloqueios
+
+Conquistas:
+- Primeiro Código
+- Sequência de 7 Dias
+- Caçador de Bugs
+- Função Desbloqueada
+
+Navegação:
+- Início
+- Aprender
+- Desafios
+- Conquistas
+- Progresso
+- Perfil
+
+Desktop com sidebar.
+Mobile com navegação adaptada.
+
+Design:
+React + TypeScript + Tailwind CSS.
+Interface moderna, profissional, acessível e responsiva.
+Gamificação sem parecer infantil.
+
+Funcionalidade:
+- Navegação
+- Seleção de linguagem
+- Início de lição
+- Resolução de desafios
+- Atualização de XP
+- Atualização de progresso
+- Desbloqueios
+- Streak
+- Conquistas
+- Feedback de respostas
+
+Dados podem ser mockados no frontend.
+
+Arquitetura:
+- Componentes
+- Páginas
+- Layouts
+- Dados mockados
+- Tipos/interfaces
+- Hooks
+- Lógica de gamificação
+- Exercícios
+- Navegação
+
+Resultado:
+Aplicação completa e funcional em React + TypeScript + Tailwind CSS.
+
+O prompt completo original está disponível na conversa anterior caso seja necessário recuperar detalhes."
+
+Esse Few-shot também foi utilizado para gerar uma segunda versão do CodeQuest.

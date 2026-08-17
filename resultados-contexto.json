@@ -1,0 +1,16 @@
+{
+  "contextoCompleto": {
+    "inputTokens": 1184,
+    "outputTokens": 8875,
+    "thinkingTokens": 1295,
+    "totalTokens": 11354,
+    "serviceTier": "standard"
+  },
+  "contextoRelevante": {
+    "inputTokens": 248,
+    "outputTokens": 6783,
+    "thinkingTokens": 1738,
+    "totalTokens": 8769,
+    "serviceTier": "standard"
+  }
+}

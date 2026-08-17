@@ -1,0 +1,191 @@
+# CONTEXTO COMPLETO DO CODEQUEST
+
+## Identidade do projeto
+
+Nome: CodeQuest
+
+Objetivo: plataforma gamificada para aprendizado de programação para iniciantes.
+
+A aplicação deve transformar o aprendizado de programação em uma jornada gamificada.
+
+## Tecnologias
+
+- React
+- TypeScript
+- Tailwind CSS
+
+## Características gerais
+
+- Aplicação web completa
+- Responsiva
+- Interface moderna
+- Interface profissional
+- Acessível para iniciantes
+- Gamificação sem aparência infantil
+- Aparência de produto real
+
+## Funcionalidades
+
+- Trilhas de aprendizado
+- Lições progressivas
+- Exercícios interativos
+- Sistema de XP
+- Níveis
+- Pontuação
+- Sequência diária de estudos
+- Conquistas
+- Progresso por linguagem
+- Desafios
+- Feedback imediato
+- Indicadores visuais de progresso
+- Desbloqueios
+
+## Navegação
+
+A aplicação possui as seguintes áreas:
+
+- Início
+- Aprender
+- Desafios
+- Conquistas
+- Progresso
+- Perfil
+
+No desktop deve existir uma sidebar.
+
+No mobile a navegação deve ser adaptada para telas menores.
+
+## Telas
+
+- Landing Page
+- Dashboard
+- Seleção de linguagem
+- Trilha de aprendizado
+- Tela de lição
+- Sistema de desafios
+
+## Gamificação
+
+O sistema possui:
+
+- XP
+- níveis
+- streak
+- conquistas
+- barra de progresso
+- desafios diários
+- desbloqueios
+
+Conquistas:
+
+- Primeiro Código
+- Sequência de 7 Dias
+- Caçador de Bugs
+- Função Desbloqueada
+
+## Experiência de aprendizado
+
+O aprendizado deve seguir uma progressão:
+
+CONCEITO → EXEMPLO → DESAFIO → FEEDBACK → RECOMPENSA → PRÓXIMO DESAFIO
+
+O usuário deve conseguir visualizar:
+
+- onde está;
+- o que acabou de aprender;
+- o que precisa fazer;
+- quanto já avançou;
+- o que será desbloqueado.
+
+## Design
+
+A interface deve utilizar React, TypeScript e Tailwind CSS.
+
+O design deve ser moderno, profissional, acessível e responsivo.
+
+A gamificação deve ser visualmente interessante sem parecer infantil.
+
+Não copiar diretamente interfaces, identidades visuais, personagens, logos, cores ou componentes de outras plataformas.
+
+## Arquitetura
+
+Organizar o projeto utilizando:
+
+- Componentes
+- Páginas
+- Layouts
+- Dados mockados
+- Tipos/interfaces
+- Hooks
+- Lógica de gamificação
+- Exercícios
+- Navegação
+
+## Dados
+
+Os dados podem ser mockados no frontend.
+
+## Objetivo do dashboard
+
+O dashboard deve permitir ao usuário acompanhar seu progresso de aprendizagem.
+
+Ele deve apresentar informações relevantes sobre:
+
+- progresso geral;
+- XP;
+- nível;
+- sequência de estudos;
+- conquistas;
+- desafios;
+- progresso nas linguagens.
+
+## Referências conceituais
+
+Foram observados padrões de plataformas como:
+
+Codecademy:
+- trilhas;
+- módulos;
+- progresso;
+- desbloqueios;
+- pequenos desafios.
+
+Duolingo:
+- jornada;
+- XP;
+- streak;
+- recompensas;
+- níveis;
+- conquistas.
+
+freeCodeCamp:
+- prática;
+- desafios;
+- exercícios progressivos;
+- projetos.
+
+Essas referências são apenas conceituais e não devem ser copiadas.
+
+## Requisitos de responsividade
+
+Desktop:
+- sidebar;
+- área principal de conteúdo;
+- indicadores de progresso.
+
+Mobile:
+- navegação adaptada;
+- conteúdo reorganizado;
+- elementos acessíveis em telas pequenas.
+
+## Resultado esperado
+
+Criar uma aplicação funcional de aprendizado de programação chamada CodeQuest.
+
+A aplicação deve apresentar uma experiência de aprendizagem gamificada e permitir que o usuário acompanhe seu progresso.
+
+## Tarefa específica
+
+Implemente uma tela de Dashboard para o CodeQuest.
+
+A tela deve permitir que o usuário visualize seu progresso de aprendizagem e suas principais informações de gamificação.

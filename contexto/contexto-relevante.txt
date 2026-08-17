@@ -1,0 +1,30 @@
+# CONTEXTO RELEVANTE — DASHBOARD
+
+O projeto se chama CodeQuest e é uma plataforma gamificada para aprendizado de programação para iniciantes.
+
+Tecnologias:
+- React
+- TypeScript
+- Tailwind CSS
+
+O dashboard deve permitir ao usuário acompanhar seu progresso de aprendizagem.
+
+Ele deve apresentar:
+
+- progresso geral;
+- XP;
+- nível;
+- sequência de estudos;
+- conquistas;
+- desafios;
+- progresso nas linguagens.
+
+O design deve ser moderno, profissional, acessível e responsivo.
+
+No desktop deve utilizar uma sidebar.
+
+No mobile a navegação deve ser adaptada para telas menores.
+
+Os dados podem ser mockados no frontend.
+
+Implemente uma tela de Dashboard para o CodeQuest.
